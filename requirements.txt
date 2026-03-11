@@ -1,0 +1,9 @@
+# Приложение использует только стандартную библиотеку Python 3.
+# Внешних pip-зависимостей нет.
+#
+# Единственное требование — наличие Tkinter (входит в стандартную поставку
+# Python, но на некоторых Linux-дистрибутивах устанавливается отдельно):
+#
+#   Debian / Ubuntu:  sudo apt install python3-tk
+#   Fedora:           sudo dnf install python3-tkinter
+#   Arch:             sudo pacman -S tk
